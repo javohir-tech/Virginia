@@ -1,5 +1,11 @@
 <template>
     <Input placeholder="Ismni kiriting..." v-model="searchQuery"/>
+    <MyButton>
+        Qo'shish
+    </MyButton>
+    <MyButton>
+        Olish
+    </MyButton>
 </template>
 
 
