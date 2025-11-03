@@ -1,0 +1,112 @@
+[
+  {
+    "id": 1,
+    "name": "Paracetamol",
+    "type": "Og‘riq qoldiruvchi",
+    "dosageForm": "Tabletka",
+    "strength": "500 mg",
+    "manufacturer": "ZamZam Pharma",
+    "prescriptionRequired": false,
+    "sideEffects": ["Ko‘ngil aynishi", "Toshma"],
+    "usage": "Og‘riq va isitmani tushirish uchun qo‘llaniladi"
+  },
+  {
+    "id": 2,
+    "name": "Ibuprofen",
+    "type": "Yallig‘lanishga qarshi",
+    "dosageForm": "Kapsula",
+    "strength": "200 mg",
+    "manufacturer": "Medline",
+    "prescriptionRequired": false,
+    "sideEffects": ["Qorin og‘rig‘i", "Bosh aylanishi"],
+    "usage": "Og‘riqni kamaytirish va yallig‘lanishga qarshi"
+  },
+  {
+    "id": 3,
+    "name": "Amoxicillin",
+    "type": "Antibiotik",
+    "dosageForm": "Kapsula",
+    "strength": "500 mg",
+    "manufacturer": "Global Med",
+    "prescriptionRequired": true,
+    "sideEffects": ["Allergik reaksiya", "Diareya"],
+    "usage": "Bakterial infeksiyalarni davolash"
+  },
+  {
+    "id": 4,
+    "name": "Cetirizine",
+    "type": "Allergiyaga qarshi",
+    "dosageForm": "Tabletka",
+    "strength": "10 mg",
+    "manufacturer": "PharmaBest",
+    "prescriptionRequired": false,
+    "sideEffects": ["Uyquchanlik"],
+    "usage": "Allergik reaksiyalarni kamaytirish"
+  },
+  {
+    "id": 5,
+    "name": "Metformin",
+    "type": "Qandli diabet dori",
+    "dosageForm": "Tabletka",
+    "strength": "850 mg",
+    "manufacturer": "HealthCare Plus",
+    "prescriptionRequired": true,
+    "sideEffects": ["Ko‘ngil aynishi", "Qorin og‘rig‘i"],
+    "usage": "2-tur diabetni davolash"
+  },
+  {
+    "id": 6,
+    "name": "Aspirin",
+    "type": "Og‘riq qoldiruvchi",
+    "dosageForm": "Tabletka",
+    "strength": "300 mg",
+    "manufacturer": "GoodMed",
+    "prescriptionRequired": false,
+    "sideEffects": ["Qon ketishi", "Qorin bezovtaligi"],
+    "usage": "Og‘riqni kamaytirish va qon quyulishini oldini olish"
+  },
+  {
+    "id": 7,
+    "name": "Omeprazole",
+    "type": "Oshqozon kislotaligini kamaytiruvchi",
+    "dosageForm": "Kapsula",
+    "strength": "20 mg",
+    "manufacturer": "HealWell",
+    "prescriptionRequired": true,
+    "sideEffects": ["Bosh og‘rig‘i", "Ich ketishi"],
+    "usage": "Gastrit va reflyuksni davolash"
+  },
+  {
+    "id": 8,
+    "name": "Loratadine",
+    "type": "Allergiyaga qarshi",
+    "dosageForm": "Tabletka",
+    "strength": "10 mg",
+    "manufacturer": "BioPharm",
+    "prescriptionRequired": false,
+    "sideEffects": ["Uyquchanlik"],
+    "usage": "Burun bitishi va qichishishni kamaytirish"
+  },
+  {
+    "id": 9,
+    "name": "Azithromycin",
+    "type": "Antibiotik",
+    "dosageForm": "Tabletka",
+    "strength": "250 mg",
+    "manufacturer": "InnovaMed",
+    "prescriptionRequired": true,
+    "sideEffects": ["Ko‘ngil aynishi", "Qorin og‘rig‘i"],
+    "usage": "O‘pka va nafas yo‘llari infeksiyasini davolash"
+  },
+  {
+    "id": 10,
+    "name": "Diclofenac",
+    "type": "Yallig‘lanishga qarshi",
+    "dosageForm": "Gel",
+    "strength": "1%",
+    "manufacturer": "UltraCare",
+    "prescriptionRequired": false,
+    "sideEffects": ["Teri qizarishi"],
+    "usage": "Mushak va bo‘g‘im og‘rig‘ini kamaytirish"
+  }
+]
