@@ -1,5 +1,5 @@
 import { db } from "@/Firebase/config";
-import { addDoc, collection, doc, setDoc, updateDoc } from "firebase/firestore";
+import { addDoc, collection, updateDoc } from "firebase/firestore";
 import { ref } from "vue"
 import medicines from '@/Data/medicines.json'
 
@@ -21,7 +21,9 @@ export function uploadDocs(collectionName) {
                 console.log(`${medicine.name} qo'shildi`)
             })
 
-            Promise.all(promises)
+            Promise.all(promises).then(res=>{
+                console.log('hammasi yuklandi')
+            })
         } catch (error) {
             console.log(error)
         }
